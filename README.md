@@ -25,5 +25,5 @@ The communication between IDE and SC is via the serial port. Baud speed is 57600
 
 ## Files section
 
-[Arduino IDE](https://github.com/CarmenPomet/Repo-Arduino-Projects/blob/master/arduino/IDE-serial/IDE-serial.ino)
-[SuperCollider] (https://github.com/CarmenPomet/Repo-Arduino-Projects/blob/master/supercollider/fm_serial.scd)
+[Arduino IDE patch](https://github.com/CarmenPomet/Repo-Arduino-Projects/blob/master/arduino/IDE-serial/IDE-serial.ino)
+[SuperCollider patch](https://github.com/CarmenPomet/Repo-Arduino-Projects/blob/master/supercollider/fm_serial.scd)
