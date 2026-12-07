@@ -1,7 +1,7 @@
 # FM SYNTH PROJECT
 
- *Status : Version 1.0*
- *Date : 07.12.2026*
+ ### *Status : Version 1.0*
+ ### *Date : 07.12.2026*
 
 ## Project Description
 This project is inspired by Alexandros Drymonitis' Digital Electronics for Musicians Book (second ed.).
@@ -13,7 +13,7 @@ via USB to my personal computer.
  index and the amplitude.
  - 2 switches: one for turning on/off the synth and the second one for changing the waveform.
 
->>> see photos for patching
+> *see photos for patching*
 
 ## Communication 
 Arduino IDE communicates with SC, translating the analog interaction to musical parameters of the synth. The 
