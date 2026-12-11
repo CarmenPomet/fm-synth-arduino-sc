@@ -1,6 +1,6 @@
 # FM SYNTH PROJECT
 
- #### *Status : Version 1.0* / *Date : 11.12.2026*
+#### *Status : Version 1.0* / *Date : 11.12.2026*
 
 ## Project Description
 This project is inspired by Alexandros Drymonitis' *Digital Electronics for Musicians Book* (2nd ed.).
